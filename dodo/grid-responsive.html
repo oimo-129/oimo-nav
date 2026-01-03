@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid布局 - 响应式网格</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        background-color: #f5f5f5;
+      }
+
+      h1 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #333;
+      }
+
+      .grid-container {
+        display: grid;
+        /* 自动填充，每列最小250px，最大1fr */
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .card {
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      .card-image {
+        width: 100%;
+        height: 180px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 48px;
+      }
+
+      .card-content {
+        padding: 20px;
+      }
+
+      .card-title {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: #333;
+      }
+
+      .card-text {
+        color: #666;
+        line-height: 1.6;
+      }
+
+      .info-box {
+        background: #e3f2fd;
+        padding: 15px;
+        border-radius: 8px;
+        margin-top: 20px;
+        text-align: center;
+      }
+
+      /* 针对不同屏幕尺寸的响应式调整 */
+      @media (max-width: 768px) {
+        .grid-container {
+          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+          gap: 15px;
+        }
+
+        h1 {
+          font-size: 24px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .grid-container {
+          grid-template-columns: 1fr; /* 小屏幕单列 */
+          gap: 10px;
+        }
+
+        body {
+          padding: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>📱 响应式网格布局</h1>
+    <div class="info-box">
+      <strong>试试调整浏览器窗口大小！</strong><br />
+      Grid会自动调整列数以适应不同屏幕尺寸
+    </div>
+
+    <br />
+
+    <div class="grid-container">
+      <div class="card">
+        <div class="card-image">🎨</div>
+        <div class="card-content">
+          <div class="card-title">设计</div>
+          <div class="card-text">创意设计与用户体验</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-image">💻</div>
+        <div class="card-content">
+          <div class="card-title">开发</div>
+          <div class="card-text">前端与后端技术栈</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-image">📊</div>
+        <div class="card-content">
+          <div class="card-title">数据</div>
+          <div class="card-text">数据分析与可视化</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-image">🚀</div>
+        <div class="card-content">
+          <div class="card-title">部署</div>
+          <div class="card-text">持续集成与交付</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-image">🔒</div>
+        <div class="card-content">
+          <div class="card-title">安全</div>
+          <div class="card-text">网络安全与防护</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-image">📈</div>
+        <div class="card-content">
+          <div class="card-title">营销</div>
+          <div class="card-text">数字营销与增长</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-image">🎯</div>
+        <div class="card-content">
+          <div class="card-title">运营</div>
+          <div class="card-text">产品运营与优化</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-image">🌟</div>
+        <div class="card-content">
+          <div class="card-title">创新</div>
+          <div class="card-text">技术创新与探索</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

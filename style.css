@@ -1,0 +1,41 @@
+@charset "UTF-8";
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* 清除浏览器默认样式 */
+body {
+  height: 100vh;
+  display: flex;
+}
+body .left {
+  display: flex;
+  flex-direction: column;
+  flex: 2;
+  background-color: red;
+}
+body .left .nav-title {
+  flex: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+body .left .nav-list {
+  flex: 10;
+  display: flex;
+  flex-direction: column;
+}
+body .left .nav-list .item {
+  flex: 1;
+  border: 1px solid #333;
+  margin-top: -1px;
+  text-align: center;
+  line-height: 106.33px; /*暂时这样设计*/
+}
+body .right {
+  flex: 10;
+  background-color: green;
+}
+
+/*# sourceMappingURL=style.css.map */
